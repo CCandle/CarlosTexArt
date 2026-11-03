@@ -23,9 +23,11 @@
 \RequirePackage{bm}
 \RequirePackage{esint}
 \RequirePackage{cases}
+\everymath{\displaystyle}
 
 % Figures and tables
 \RequirePackage{graphicx}
+\graphicspath{{img/}{fig/}{pic/}}
 \RequirePackage{float}
 \RequirePackage{caption}
 \RequirePackage{subcaption}
